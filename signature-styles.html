@@ -1,23 +1,65 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Signature Styles | Sancta Maria</title><meta name="theme-color" content="#11100e">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#11100e">
+<meta name="description" content="Signature Styles — discover the Sancta Maria collection.">
+<title>Signature Styles | Sancta Maria</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&family=Italianno&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
-<body data-collection="signature">
+<body class="collection-landing" data-collection="signature">
 <header class="header" id="header">
-<a href="index.html#home" class="logo">SANCTA <span>MARIA</span><small>THE ART OF ELEGANCE</small></a>
-<nav class="nav" id="nav" aria-label="Main navigation"><a href="index.html#home">Home</a><a href="index.html#collection">Collection</a><a href="index.html#new-arrivals">New Arrivals</a><a href="index.html#about">Our Story</a><a href="index.html#contact">Contact</a></nav>
-<div class="header-tools" aria-label="Your shopping links"><a href="wishlist.html" aria-label="Wishlist"><span>♡</span><small>Wishlist</small></a><a href="favorites.html" aria-label="Favorites"><span>♥</span><small>Favorites</small></a><a href="cart.html" aria-label="Shopping bag"><span>♧</span><small>Bag <b class="nav-count" data-cart-count>0</b></small></a></div>
-<button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <a href="index.html#home" class="logo">SANCTA <span>MARIA</span><small>THE ART OF ELEGANCE</small></a>
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <a href="index.html#home">Home</a><a href="index.html#collection">Collections</a><a href="index.html#about">Our Story</a><a href="index.html#contact">Contact</a>
+  </nav>
+  <div class="header-tools" aria-label="Your shopping links">
+    <a href="wishlist.html" aria-label="Wishlist" title="Wishlist"><span>♡</span><small>Wishlist</small></a>
+    <a href="favorites.html" aria-label="Favorites" title="Favorites"><span>♥</span><small>Favorites</small></a>
+    <a href="cart.html" aria-label="Shopping bag" title="Shopping bag"><span>♧</span><small>Bag <b class="nav-count" data-cart-count>0</b></small></a>
+  </div>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
 </header>
 <main class="collection-page-main">
-<section class="collection-page-hero"><span class="section-label">02 — THE ESSENTIALS</span><h1>Signature Styles</h1><p>Discover signature pieces selected to make every moment feel special.</p><a class="collection-back-link" href="index.html#collection">← BACK TO COLLECTIONS</a></section>
-<section class="products section-padding collection-products"><div class="section-heading"><div><span class="section-label">DISCOVER YOUR STYLE</span><h2>Signature <i>Selection</i></h2></div></div><div class="product-grid" id="productGrid"></div></section>
+  <section class="collection-masthead">
+    <div class="collection-masthead-image" role="img" aria-label="Signature Styles fashion editorial"></div>
+    <div class="collection-masthead-shade"></div>
+    <div class="collection-masthead-copy">
+      <span class="collection-kicker">02 / THE ESSENTIALS</span>
+      <h1>Signature Styles</h1>
+      <p>Distinctive pieces. Timeless attitude. An unmistakable point of view.</p>
+      <a href="#collection-products" class="collection-discover">DISCOVER THE EDIT <span>↓</span></a>
+    </div>
+    <span class="collection-masthead-side">SANCTA MARIA · THE ART OF ELEGANCE</span>
+  </section>
+  <div class="collection-breadcrumb"><a href="index.html">HOME</a><span>/</span><a href="index.html#collection">COLLECTIONS</a><span>/</span><span>SIGNATURE STYLES</span></div>
+  <section class="collection-story">
+    <div class="collection-story-label"><span class="section-label">THE SANCTA MARIA SIGNATURE</span><span class="collection-story-number">02 — 03</span></div>
+    <div class="collection-story-copy"><h2>Your style <i>your signature.</i></h2><p>Discover the signature side of Sancta Maria — considered pieces with a refined point of view, created for moments that deserve a little more.</p></div>
+    <div class="collection-story-mark">SM</div>
+  </section>
+  <section class="products section-padding collection-products" id="collection-products">
+    <div class="section-heading collection-products-heading">
+      <div><span class="section-label">THE SANCTA MARIA SIGNATURE</span><h2>The signature selection</h2><p>Explore our signature and premium collection pieces.</p></div>
+      <a class="text-link" href="index.html#collection">← ALL COLLECTIONS</a>
+    </div>
+    <div class="product-grid" id="productGrid"></div>
+  </section>
+  <section class="collection-bottom-cta"><span class="section-label">THE SANCTA MARIA EXPERIENCE</span><h2>Elegance is <i>always personal.</i></h2><a href="index.html#contact" class="outline-btn">CONNECT WITH US ↗</a></section>
 </main>
-<footer class="footer"><div class="footer-bottom"><span>© <span id="year"></span> SANCTA MARIA. ALL RIGHTS RESERVED.</span><span>MADE WITH ELEGANCE.</span></div></footer>
-<script src="script.js"></script><script src="shop.js"></script>
-</body></html>
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand"><a href="index.html" class="logo footer-logo">SANCTA <span>MARIA</span><small>THE ART OF ELEGANCE</small></a><p>An expression of individuality. A celebration of timeless elegance.</p></div>
+    <div class="footer-links"><h4>EXPLORE</h4><a href="index.html">Home</a><a href="index.html#collection">Collections</a><a href="women.html">Women's Edit</a><a href="signature-styles.html">Signature Styles</a><a href="new-arrivals.html">New Arrivals</a></div>
+    <div class="footer-links"><h4>CONNECT</h4><a href="https://wa.me/917827053755" target="_blank" rel="noopener noreferrer">WhatsApp</a><a href="https://instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="mailto:hello@sanctamaria.com">Email Us</a></div>
+  </div>
+  <div class="footer-bottom"><span>© <span id="year"></span> SANCTA MARIA. ALL RIGHTS RESERVED.</span><span>MADE WITH ELEGANCE.</span></div>
+</footer>
+<script src="script.js"></script>
+<script src="shop.js"></script>
+</body>
+</html>
