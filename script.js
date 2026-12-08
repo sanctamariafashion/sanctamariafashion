@@ -163,7 +163,7 @@ function openProduct(productId) {
     item => item.id === Number(productId)
   );
 
-  if (!product) return;
+  if (!product || !modal) return;
 
   selectedProduct = product;
 
@@ -194,6 +194,7 @@ function openProduct(productId) {
 
 function closeModal() {
 
+  if (!modal) return;
   modal.classList.remove("active");
 
   modal.setAttribute("aria-hidden", "true");
@@ -207,7 +208,7 @@ function closeModal() {
 
 // PRODUCT CLICK EVENTS
 
-productGrid.addEventListener("click", function(event) {
+productGrid?.addEventListener("click", function(event) {
 
   const button = event.target.closest("[data-product-id]");
 
@@ -225,9 +226,9 @@ productGrid.addEventListener("click", function(event) {
 
 // CLOSE BUTTON
 
-modalClose.addEventListener("click", closeModal);
+modalClose?.addEventListener("click", closeModal);
 
-modalOverlay.addEventListener("click", closeModal);
+modalOverlay?.addEventListener("click", closeModal);
 
 
 // ESCAPE KEY
@@ -243,7 +244,7 @@ document.addEventListener("keydown", function(event) {
 
 // WHATSAPP ORDER
 
-orderButton.addEventListener("click", function() {
+orderButton?.addEventListener("click", function() {
 
   if (!selectedProduct) return;
 
@@ -294,7 +295,7 @@ Thank you!
 
 // MOBILE NAVIGATION
 
-menuToggle.addEventListener("click", function() {
+menuToggle?.addEventListener("click", function() {
 
   const isOpen = nav.classList.toggle("active");
 
@@ -328,8 +329,8 @@ document.querySelectorAll(".nav a").forEach(link => {
 
 // FOOTER YEAR
 
-document.getElementById("year").textContent =
-  new Date().getFullYear();
+const yearElement = document.getElementById("year");
+if (yearElement) yearElement.textContent = new Date().getFullYear();
 
 
 // PAGE LOADER
