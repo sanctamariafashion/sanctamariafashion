@@ -95,7 +95,15 @@ function displayProducts() {
 
   if (!productGrid) return;
 
-  productGrid.innerHTML = products.map(product => {
+  const collection = document.body.dataset.collection || "all";
+  const visibleProducts = products.filter(product => {
+    if (collection === "women") return /women/i.test(product.category);
+    if (collection === "signature") return /signature|premium/i.test(product.category) || product.id === 1;
+    if (collection === "new-arrivals") return /new arrival/i.test(product.tag);
+    return true;
+  });
+
+  productGrid.innerHTML = visibleProducts.map(product => {
 
     return `
       <article class="product-card" data-id="${product.id}">
