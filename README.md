@@ -1,16 +1,15 @@
-## Hi there 👋
+# Sancta Maria — The Art of Elegance
 
-<!--
-**sanctamariafashion/sanctamariafashion** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+A responsive luxury fashion storefront built with HTML, CSS and vanilla JavaScript.
 
-Here are some ideas to get you started:
+## Features
+- Responsive desktop and mobile layout
+- Collection and new arrivals sections
+- Product quick-view modal with size selection
+- WhatsApp product enquiry flow
+- About, contact and footer sections
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Deploy with GitHub Pages
+In the repository, open **Settings → Pages**. Choose **Deploy from a branch**, select **main** and **/(root)**, then save.
+
+The product catalogue and WhatsApp contact number are configured in `script.js`.
