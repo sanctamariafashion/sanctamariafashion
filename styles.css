@@ -1309,3 +1309,14 @@ main,.shop-page{transition:opacity .25s ease,transform .25s ease}
 @media(max-width:1050px) and (min-width:769px){.header{gap:15px;padding-left:3%;padding-right:3%}.header .logo{font-size:19px;letter-spacing:2px}.header .logo small{font-size:6px;letter-spacing:2.5px}.header .nav{gap:13px}.header .nav a{font-size:9px;letter-spacing:.8px}.header-tools{gap:10px}.header-tools a{font-size:9px}}
 @media(max-width:768px){.header{min-height:76px;padding:17px 5%;gap:10px}.header .logo{font-size:20px;letter-spacing:2px}.header .logo small{letter-spacing:2.5px}.header-tools{margin-left:auto;gap:13px}.header-tools a{flex-direction:column;gap:2px;font-size:8px;letter-spacing:0}.header-tools a>span{font-size:19px}.header .nav{z-index:105;gap:27px;padding-top:105px}.header .nav a{font-size:12px;letter-spacing:2px}.menu-toggle{margin-left:4px;flex:0 0 32px}}
 @media(max-width:380px){.header-tools{gap:9px}.header-tools small{font-size:7px}.header .logo{font-size:18px}.header .logo small{font-size:6px}}
+
+/* COLLECTION LANDING PAGES — SAME SANCTA MARIA HOME PALETTE */
+.collection-page-main{min-height:100vh;background:var(--bg);padding-top:88px}
+.collection-page-hero{min-height:330px;padding:85px 8% 55px;text-align:center;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(180deg,#191714 0%,#11100e 100%)}
+.collection-page-hero .section-label{margin-bottom:14px}
+.collection-page-hero h1{font-size:clamp(54px,8vw,88px);line-height:1;margin-bottom:14px}
+.collection-page-hero p{max-width:560px;color:var(--muted);font-size:12px;line-height:1.9}
+.collection-back-link{margin-top:25px;color:var(--gold);font-size:9px;letter-spacing:2px;border-bottom:1px solid rgba(199,168,121,.55);padding-bottom:7px}
+.collection-products{background:var(--bg)!important;padding-top:55px}
+.collection-page-main .product-grid{animation:fadeUp .5s ease both}
+@media(max-width:768px){.collection-page-main{padding-top:76px}.collection-page-hero{min-height:290px;padding:65px 6% 40px}.collection-page-hero h1{font-size:54px}.collection-products{padding-top:35px}}
