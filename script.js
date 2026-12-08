@@ -131,6 +131,11 @@ function displayProducts() {
           <span class="product-price">
             ${formatPrice(product.price)}
           </span>
+          <div class="product-actions">
+            <button type="button" data-favorite-id="${product.id}" aria-label="Add to favorites">♡ Favorite</button>
+            <button type="button" data-wishlist-id="${product.id}" aria-label="Add to wishlist">＋ Wishlist</button>
+            <button type="button" data-cart-id="${product.id}" aria-label="Add to cart">Add to bag</button>
+          </div>
 
         </div>
 
@@ -200,6 +205,7 @@ productGrid.addEventListener("click", function(event) {
 
   const card = event.target.closest(".product-card");
 
+  if (event.target.closest("[data-favorite-id], [data-wishlist-id], [data-cart-id]")) return;
   if (button) {
     openProduct(button.dataset.productId);
   } else if (card) {
