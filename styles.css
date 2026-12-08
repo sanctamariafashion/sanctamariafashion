@@ -1293,3 +1293,19 @@ main,.shop-page{transition:opacity .25s ease,transform .25s ease}
 .sm-size-panel .shop-primary{width:100%;justify-content:center;margin-top:0}
 .sm-size-close{position:absolute;right:14px;top:8px;border:0;background:none;color:var(--white);font-size:30px;cursor:pointer}
 @media(max-width:480px){.sm-size-panel{padding:32px 22px}.sm-size-panel h2{font-size:36px}}
+
+
+/* REFINED, AIRY HEADER */
+.header{min-height:88px;padding:18px 5.5%;gap:26px;background:rgba(17,16,14,.22);backdrop-filter:blur(8px)}
+.header .logo{flex:0 0 auto;font-size:23px;letter-spacing:3px}
+.header .nav{flex:1;justify-content:center;gap:clamp(16px,2.2vw,34px)}
+.header .nav a{font-size:10px;letter-spacing:1.5px;white-space:nowrap}
+.header-tools{display:flex;align-items:center;gap:17px;flex:0 0 auto}
+.header-tools a{display:flex;align-items:center;gap:5px;color:var(--cream);font-size:10px;letter-spacing:.7px;transition:color .25s}
+.header-tools a:hover{color:var(--gold)}
+.header-tools a>span{font-size:21px;line-height:1;color:var(--gold)}
+.header-tools small{font:inherit}
+.header-tools .nav-count{min-width:16px;height:16px;font-size:8px;margin-left:2px}
+@media(max-width:1050px) and (min-width:769px){.header{gap:15px;padding-left:3%;padding-right:3%}.header .logo{font-size:19px;letter-spacing:2px}.header .logo small{font-size:6px;letter-spacing:2.5px}.header .nav{gap:13px}.header .nav a{font-size:9px;letter-spacing:.8px}.header-tools{gap:10px}.header-tools a{font-size:9px}}
+@media(max-width:768px){.header{min-height:76px;padding:17px 5%;gap:10px}.header .logo{font-size:20px;letter-spacing:2px}.header .logo small{letter-spacing:2.5px}.header-tools{margin-left:auto;gap:13px}.header-tools a{flex-direction:column;gap:2px;font-size:8px;letter-spacing:0}.header-tools a>span{font-size:19px}.header .nav{z-index:105;gap:27px;padding-top:105px}.header .nav a{font-size:12px;letter-spacing:2px}.menu-toggle{margin-left:4px;flex:0 0 32px}}
+@media(max-width:380px){.header-tools{gap:9px}.header-tools small{font-size:7px}.header .logo{font-size:18px}.header .logo small{font-size:6px}}
