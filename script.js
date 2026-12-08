@@ -341,7 +341,7 @@ window.addEventListener("load", function() {
 
   setTimeout(function() {
 
-    loader.classList.add("hide");
+    if (loader) loader.classList.add("hide");
 
   }, 500);
 
