@@ -1228,3 +1228,53 @@ i {
     transition-duration: .01ms !important;
   }
 }
+
+
+/* SHOPPING FEATURES */
+.nav-count{display:inline-grid;place-items:center;min-width:18px;height:18px;padding:0 5px;border-radius:50%;background:var(--gold);color:#17130e;font-size:9px;letter-spacing:0;margin-left:4px}
+.product-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:13px}
+.product-actions button,.shop-action{border:1px solid rgba(199,168,121,.55);background:transparent;color:var(--cream);padding:11px 8px;font-size:9px;letter-spacing:1px;cursor:pointer;transition:background .25s,color .25s,border-color .25s}
+.product-actions button:last-child{grid-column:1/-1;background:var(--gold);color:#17130e;border-color:var(--gold)}
+.product-actions button:hover,.shop-action:hover{background:var(--gold);color:#17130e;border-color:var(--gold)}
+.shop-page{min-height:100vh;padding:150px 8% 90px;background:var(--bg)}
+.shop-page-head{text-align:center;margin:0 auto 48px;max-width:720px}
+.shop-page-head h1{font-size:clamp(48px,7vw,78px);margin-bottom:12px}
+.shop-page-head p{color:var(--muted);font-size:12px;line-height:1.8}
+.shop-list{display:grid;gap:18px;max-width:1000px;margin:auto}
+.shop-item{display:grid;grid-template-columns:120px 1fr auto;gap:20px;align-items:center;padding:16px;background:var(--bg-light);border:1px solid rgba(255,255,255,.08);animation:fadeUp .45s ease both}
+.shop-item img{width:120px;height:145px;object-fit:cover}
+.shop-item h3{font-size:25px;margin-bottom:7px}
+.shop-item p,.shop-muted{color:var(--muted);font-size:11px;line-height:1.8}
+.shop-item-price{color:var(--gold);font-size:13px;margin-top:8px}
+.shop-item-actions{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end}
+.shop-item-actions button{border:1px solid rgba(199,168,121,.5);background:transparent;color:var(--cream);padding:10px 12px;font-size:9px;letter-spacing:1px;cursor:pointer}
+.shop-item-actions button:hover{background:var(--gold);color:#17130e}
+.shop-empty{text-align:center;padding:55px 20px;background:var(--bg-light);color:var(--muted);line-height:2}
+.shop-empty h2{font-size:38px;color:var(--white);margin-bottom:10px}
+.shop-empty a,.shop-primary{display:inline-flex;margin-top:20px;padding:14px 22px;background:var(--gold);color:#17130e;border:1px solid var(--gold);font-size:10px;letter-spacing:1.5px;cursor:pointer}
+.shop-summary{max-width:1000px;margin:28px auto 0;padding:24px;background:var(--bg-light);display:flex;justify-content:space-between;align-items:center;gap:20px}
+.shop-summary strong{color:var(--gold);font-size:20px}
+.shop-form{max-width:760px;margin:auto;display:grid;gap:16px;background:var(--bg-light);padding:28px}
+.shop-form label{display:grid;gap:8px;color:var(--cream);font-size:10px;letter-spacing:1px}
+.shop-form input,.shop-form textarea,.shop-form select{width:100%;padding:14px;background:#24211c;border:1px solid #514638;color:var(--white);font:12px var(--sans);outline:none}
+.shop-form textarea{min-height:90px;resize:vertical}
+.shop-form input:focus,.shop-form textarea:focus{border-color:var(--gold)}
+.shop-form .shop-primary{justify-content:center;width:100%;font:600 10px var(--sans);letter-spacing:2px}
+.shop-note{max-width:760px;margin:18px auto;color:var(--muted);font-size:10px;line-height:1.8}
+body.page-leaving main,body.page-leaving .shop-page{opacity:0;transform:translateY(10px)}
+main,.shop-page{transition:opacity .25s ease,transform .25s ease}
+@media(max-width:768px){
+ .nav{overflow-y:auto;padding-bottom:50px}
+ .nav-count{display:inline-grid}
+ .shop-page{padding:115px 5% 65px}
+ .shop-page-head{margin-bottom:30px}
+ .shop-item{grid-template-columns:86px 1fr;gap:13px;padding:12px}
+ .shop-item img{width:86px;height:112px;grid-row:span 2}
+ .shop-item h3{font-size:21px}
+ .shop-item-actions{grid-column:2;justify-content:flex-start}
+ .shop-item-actions button{padding:9px}
+ .shop-summary{align-items:flex-start;flex-direction:column;padding:18px}
+ .shop-form{padding:20px}
+ .product-actions button{font-size:8px;padding:10px 5px}
+}
+@media(prefers-reduced-motion:reduce){main,.shop-page{transition:none}}
