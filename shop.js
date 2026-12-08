@@ -1,6 +1,11 @@
 /* Sancta Maria shopping interactions */
 (() => {
- const PRODUCTS = typeof products !== "undefined" ? products : [];
+ const PRODUCTS = typeof products !== "undefined" ? products : [
+  {id:1,name:"The Classic Edit",category:"Signature Collection",price:2499,description:"A timeless addition to your wardrobe, designed for effortless elegance.",image:"https://images.unsplash.com/photo-1539109136881-3be0616acf4b?auto=format&fit=crop&w=900&q=85",tag:"NEW ARRIVAL"},
+  {id:2,name:"The Evening Look",category:"Evening Collection",price:3299,description:"A sophisticated look that brings confidence and contemporary elegance.",image:"https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=900&q=85",tag:"BESTSELLER"},
+  {id:3,name:"The Modern Muse",category:"Women's Collection",price:2799,description:"A carefully selected style for those who love understated luxury.",image:"https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=900&q=85",tag:"NEW ARRIVAL"},
+  {id:4,name:"The Signature Style",category:"Premium Collection",price:3599,description:"An expressive statement piece for your everyday fashion wardrobe.",image:"https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=900&q=85",tag:"EXCLUSIVE"}
+ ];
  const keys={wishlist:"sm_wishlist",favorites:"sm_favorites",cart:"sm_cart"};
  const read=k=>{try{return JSON.parse(localStorage.getItem(k)||"[]")}catch{return []}};
  const save=(k,v)=>localStorage.setItem(k,JSON.stringify(v));
